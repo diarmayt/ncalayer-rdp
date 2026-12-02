@@ -1,0 +1,42 @@
+{
+  "manifest_version": 3,
+  "name": "NCALayer RDP Port",
+  "version": "1.0",
+  "description": "Redirects NCALayer WebSocket port 13579 to the RDP session port configured via Chrome policy.",
+  "permissions": ["storage"],
+  "storage": {
+    "managed_schema": "schema.json"
+  },
+  "icons": {
+    "128": "icon.png"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "*://*.gov.kz/*",
+        "*://*.egov.kz/*",
+        "*://*.enbek.kz/*",
+        "*://*.salyk.kz/*",
+        "*://*.mitwork.kz/*",
+        "*://*.sk.kz/*"
+      ],
+      "js": ["bridge.js"],
+      "run_at": "document_start",
+      "all_frames": true
+    },
+    {
+      "matches": [
+        "*://*.gov.kz/*",
+        "*://*.egov.kz/*",
+        "*://*.enbek.kz/*",
+        "*://*.salyk.kz/*",
+        "*://*.mitwork.kz/*",
+        "*://*.sk.kz/*"
+      ],
+      "js": ["redirect.js"],
+      "run_at": "document_start",
+      "world": "MAIN",
+      "all_frames": true
+    }
+  ]
+}

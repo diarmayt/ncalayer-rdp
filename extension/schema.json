@@ -1,0 +1,9 @@
+{
+  "type": "object",
+  "properties": {
+    "port": {
+      "title": "NCALayer Port",
+      "type": "integer"
+    }
+  }
+}

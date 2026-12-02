@@ -1,0 +1,6 @@
+Windows Registry Editor Version 5.00
+
+; Force-install NCALayer RDP Port for all users of this server.
+; If value "1" is already used by another extension, pick the next free number.
+[HKEY_LOCAL_MACHINE\SOFTWARE\Policies\Google\Chrome\ExtensionInstallForcelist]
+"1"="bccnkkmfhoigmkfpdgailfgcooamenea;https://clients2.google.com/service/update2/crx"

@@ -1,0 +1,6 @@
+Windows Registry Editor Version 5.00
+
+; Example: NCALayer port for the current user session = 13580 (0x350c).
+; On a server this value is written per session by the logon script.
+[HKEY_CURRENT_USER\Software\Policies\Google\Chrome\3rdparty\extensions\bccnkkmfhoigmkfpdgailfgcooamenea\policy]
+"port"=dword:0000350c
